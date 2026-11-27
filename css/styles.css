@@ -17,9 +17,14 @@ html {
 }
 
 body {
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-  line-height: 1.2rem;
+  font-family: "Agrave Pro", cursive, sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 1rem; 
+  line-height: 1.5rem;
 }
+
+
 
 /* ========================================================================
                      VARIABLES
@@ -53,23 +58,22 @@ body {
   --shadow-lg: 0 8px 24px hsla(220, 20%, 20%, 0.12);
 }
 
-/* Agrega stylo al texto del encabezado */
-
-.playwrite-fr-trad {
+header {
   font-family: "Playwrite FR Trad", cursive;
   font-optical-sizing: auto;
   font-size: 15px;
   font-weight: 20px;
   font-style: italic;
-}
-
-header {
   display: grid;
   grid-template-columns: 1fr 2fr;
   align-items: center;
   padding: 1.5rem;
   border-color: 2px;
-  background-color: hsl(120, 86%, 78%);
+  background-color: hsl(120, 77%, 80%);
+}
+
+header h1{
+  color: hsl(207, 70%, 42%);
 }
 
 .logo-titulo {
@@ -77,8 +81,42 @@ header {
   align-items: center;
 }
 
+header p {
+  font-size: 20px;
+  color: hsl(350, 73%, 44%)
+}
+
+/* ========================================================================
+                     MAIN
+======================================================================== */
+
+.generacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  padding: 0.5rem;
+}
+
+.boton-generar {
+  padding: 0.2rem;
+  margin-left: 10px;
+}
 
 
+
+/* ========================================================================
+                     FOOTER
+======================================================================== */
+
+footer {
+  font-size: 0.8rem;
+  background-color: hsl(120, 77%, 80%);
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  text-align: center;
+  font-weight: bold;
+}
 
 
 
