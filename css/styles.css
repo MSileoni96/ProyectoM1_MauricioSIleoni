@@ -87,7 +87,7 @@ header p {
 }
 
 /* ========================================================================
-                     MAIN
+                     MAIN SECTION GENERACION
 ======================================================================== */
 
 .generacion {
@@ -96,11 +96,40 @@ header p {
   align-items: center;
   font-size: 15px;
   padding: 0.5rem;
+  gap: 15px;
 }
 
-.boton-generar {
+.boton {
   padding: 0.2rem;
   margin-left: 10px;
+  background-color: hsl(200deg 57.15% 57.43%);
+  font-family: "Playwrite FR Trad", cursive;
+  font-optical-sizing: auto;
+  font-style: italic;
+  font-size: 20px;
+  font-weight: 550;
+  color: hsl(339.58deg 69.74% 13.14%);
+  border-radius: 8%;
+  transition: 0.2s ease;
+  overflow: hidden;
+}
+
+.contenedor-boton:hover .boton {
+  transform: translateY(-2px);
+}
+
+/* ========================================================================
+                     MAIN SECTION COLUMNAS
+======================================================================== */
+
+.columnas {
+  display: grid;
+  box-sizing: border-box;
+  grid-template-columns: repeat(6, 1fr); 
+  grid-template-rows: 1fr;
+  min-height: 100vh;
+  gap: 20px;
+  border-top: 1px solid hsl(0, 0%, 20%);
 }
 
 
