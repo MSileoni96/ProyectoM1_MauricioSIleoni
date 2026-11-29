@@ -128,7 +128,6 @@ header p {
   grid-template-columns: repeat(6, 1fr); 
   grid-template-rows: 1fr;
   min-height: 100vh;
-  gap: 20px;
   border-top: 1px solid hsl(0, 0%, 20%);
 }
 
