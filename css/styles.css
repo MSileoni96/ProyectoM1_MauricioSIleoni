@@ -22,8 +22,12 @@ body {
   font-style: normal;
   font-size: 1rem; 
   line-height: 1.5rem;
+  height: 100%;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
-
 
 
 /* ========================================================================
@@ -56,6 +60,16 @@ body {
   --shadow-sm: 0 1px 3px hsla(220, 20%, 20%, 0.1);
   --shadow-md: 0 4px 12px hsla(220, 20%, 20%, 0.08);
   --shadow-lg: 0 8px 24px hsla(220, 20%, 20%, 0.12);
+}
+
+/* ========================================================================
+                     MAIN HEADER
+======================================================================== */
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 header {
@@ -97,6 +111,7 @@ header p {
   font-size: 15px;
   padding: 0.5rem;
   gap: 15px;
+  background-color: hsl(155, 79%, 58%);
 }
 
 .boton {
@@ -122,15 +137,35 @@ header p {
                      MAIN SECTION COLUMNAS
 ======================================================================== */
 
-.columnas {
-  display: grid;
-  box-sizing: border-box;
-  grid-template-columns: repeat(6, 1fr); 
-  grid-template-rows: 1fr;
-  min-height: 100vh;
-  border-top: 1px solid hsl(0, 0%, 20%);
+.section-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
+
+.columnas {
+  display: flex;
+  min-height: 100px;
+  position: relative;
+  flex: 1;
+
+}
+
+.col {
+  display: flex;
+  position: relative;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 9vh;
+  }
+
+.col div {
+  align-items: center;
+  justify-content: flex-end;
+}
 
 
 /* ========================================================================
@@ -140,7 +175,6 @@ header p {
 footer {
   font-size: 0.8rem;
   background-color: hsl(120, 77%, 80%);
-  margin-top: 0.5rem;
   padding: 0.5rem;
   text-align: center;
   font-weight: bold;
