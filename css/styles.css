@@ -116,7 +116,6 @@ header p {
 
 .boton {
   padding: 0.2rem;
-  margin-left: 10px;
   background-color: hsl(200deg 57.15% 57.43%);
   font-family: "Playwrite FR Trad", cursive;
   font-optical-sizing: auto;
@@ -131,6 +130,28 @@ header p {
 
 .contenedor-boton:hover .boton {
   transform: translateY(-2px);
+}
+
+.boton-eleccion {
+font-size: 1rem;
+  padding: 0.2rem;
+  margin-left: 1.5rem;
+  font-family: "Playwrite FR Trad", cursive;
+  font-optical-sizing: auto;
+  font-style: bolder;
+  background-color: hsl(0, 4%, 50%);
+  border-radius: 15%;
+}
+
+.contenedor-tamano {
+  display: none;
+}
+
+.contenedor-tamano.visible {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  z-index: 1;
 }
 
 /* ========================================================================
@@ -163,10 +184,26 @@ header p {
   }
 
 .col div {
+  margin-bottom: 30px;
   align-items: center;
   justify-content: flex-end;
 }
 
+.open {
+  width: 30px;
+  height: 25px;
+  background: transparent;
+  position: absolute;
+  border: 0;
+}
+
+.open svg {
+  display: none;
+}
+
+.open svg.visible {
+  display: block;
+}
 
 /* ========================================================================
                      FOOTER
