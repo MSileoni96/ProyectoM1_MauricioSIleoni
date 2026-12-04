@@ -1,5 +1,5 @@
 /* ========================================================================
-                     RESET BÁSICO
+                         RESET BÁSICO
 ======================================================================== */
 
 * {
@@ -8,87 +8,76 @@
   box-sizing: border-box;
 }
 
+
 /* ========================================================================
-                     HTML y BODY
+                         HTML Y BODY
 ======================================================================== */
 
-html {
-  font-size: 100%;
-}
+/* Define la estructura vertical general de la página mediante Flexbox */
 
 body {
   font-family: "Agrave Pro", cursive, sans-serif;
-  font-optical-sizing: auto;
+
   font-style: normal;
-  font-size: 1rem; 
+  font-size: 1rem;  
   line-height: 1.5rem;
-  height: 100%;
-  width: 100%;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background-color: var(--color-fondo);
 }
 
 
-/* ========================================================================
-                     VARIABLES
+/* ========================================================================                         VARIABLES
 ======================================================================== */
 
-:root {
-   /* Paleta de colores primarios */
-  --color-primario-rojo: hsl(0, 100%, 50%);
-  --color-primario-azul: hsl(240, 100%, 50%);
-  --color-primario-verde: hsl(120, 100%, 50%);
- 
-  /* Colores neutros */
-  --color-negro: hsl(0, 0%, 0%);
-  --color-blanco: hsl(0, 0%, 100%);
-  
-  /* Espaciado */
-  --espacio-xs: 0.5rem;
-  --espacio-sm: 1rem;
-  --espacio-md: 1.5rem;
-  --espacio-lg: 2rem;
-  --espacio-xl: 3rem;
-  
-   /* Radios de borde */
-  --radius-sm: 0.5rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
+/* Centraliza valores reutilizables para mantener consistencia visual */
 
-  /* Sombras */
-  --shadow-sm: 0 1px 3px hsla(220, 20%, 20%, 0.1);
-  --shadow-md: 0 4px 12px hsla(220, 20%, 20%, 0.08);
-  --shadow-lg: 0 8px 24px hsla(220, 20%, 20%, 0.12);
+:root {
+  --color-fondo: hsl(340, 45%, 98%);
+  --color-header: hsl(340, 65%, 94%);
+  --color-generacion: hsl(335, 55%, 84%);
+  --color-boton: hsl(245, 30%, 43%);
+  --color-boton-texto: hsl(0, 0%, 100%);
+  --color-texto: hsl(245, 20%, 23%);
+  --color-footer: hsl(340, 65%, 94%);
+  --color-blanco: hsl(0, 0%, 100%);
+
+  --espacio-sm: 1rem;
 }
 
+
 /* ========================================================================
-                     MAIN HEADER
+                         MAIN Y HEADER
 ======================================================================== */
 
 main {
   flex: 1;
   display: flex;
   flex-direction: column;
+  background-color: var(--color-fondo);
 }
+
+/* Estructura y presentación del encabezado */
 
 header {
   font-family: "Playwrite FR Trad", cursive;
   font-optical-sizing: auto;
   font-size: 15px;
-  font-weight: 20px;
+  font-weight: 400;
   font-style: italic;
   display: grid;
   grid-template-columns: 1fr 2fr;
   align-items: center;
   padding: 1.5rem;
-  border-color: 2px;
-  background-color: hsl(120, 77%, 80%);
+  background-color: var(--color-header);
 }
 
-header h1{
+header h1 {
   color: hsl(207, 70%, 42%);
 }
+
+/* Organiza el logotipo y el título */
 
 .logo-titulo {
   display: flex;
@@ -97,12 +86,15 @@ header h1{
 
 header p {
   font-size: 20px;
-  color: hsl(350, 73%, 44%)
+  color: var(--color-texto);
 }
 
+
 /* ========================================================================
-                     MAIN SECTION GENERACION
+                         MAIN SECTION GENERACIÓN
 ======================================================================== */
+
+/* Organiza los controles de generación y configuración de la paleta */
 
 .generacion {
   display: flex;
@@ -111,188 +103,177 @@ header p {
   font-size: 15px;
   padding: 0.5rem;
   gap: 15px;
-  background-color: hsl(155, 79%, 58%);
+  background-color: var(--color-generacion);
+  color: var(--color-texto);
 }
+
+/* Estilo general del botón GENERAR */
 
 .boton {
-  padding: 0.2rem;
-  background-color: hsl(200deg 57.15% 57.43%);
-  font-family: "Playwrite FR Trad", cursive;
-  font-optical-sizing: auto;
-  font-style: italic;
-  font-size: 20px;
-  font-weight: 550;
-  color: hsl(339.58deg 69.74% 13.14%);
-  border-radius: 8%;
+  padding: 0.4rem 1rem;
+  background-color: var(--color-boton);
+  font-family: "Agrave Pro", cursive, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-boton-texto);
+  border: 1px solid var(--color-boton);
+  border-radius: 0.5rem;
+  cursor: pointer;
   transition: 0.2s ease;
-  overflow: hidden;
+  
 }
 
-.contenedor-boton:hover .boton {
+/* Efecto visual al pasar el mouse por encima del botón */
+
+.boton:hover {
   transform: translateY(-2px);
 }
 
-.boton-eleccion {
-font-size: 1rem;
-  padding: 0.2rem;
-  margin-left: 1.5rem;
-  font-family: "Playwrite FR Trad", cursive;
-  font-optical-sizing: auto;
-  font-style: bolder;
-  background-color: hsl(0, 4%, 50%);
-  border-radius: 15%;
+/* Estilo de los selectores de cantidad y formato */
+
+.generacion select {
+  padding: 0.4rem 0.6rem;
+  font-family: "Agrave Pro", cursive, sans-serif;
+  font-size: 1rem;
+  color: var(--color-texto);
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-boton);
+  border-radius: 0.5rem;
+  cursor: pointer;
 }
 
-.contenedor-tamano {
-  display: none;
+.tamano {
+  font-size: 1.2rem;
 }
 
-.contenedor-tamano.visible {
-  display: flex;
-  flex-direction: column;
-  position: absolute;
-  z-index: 1;
+#toast {
+  position: fixed;
+  margin-bottom: 5rem;
+  bottom: 2rem;
+  transform: translateY(2rem);
+  padding: 1rem;
+  background: hsl(323, 50%, 34%);
+  color: hsl(0, 13%, 82%);
+  font-weight: 400;
+  border-radius: 0.5rem;
+  opacity: 0;
+  z-index: 1000;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+#toast.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* ========================================================================
-                     MAIN SECTION COLUMNAS
+                         MAIN SECTION COLUMNAS
 ======================================================================== */
-
 .section-column {
   display: flex;
-  flex-direction: column;
   flex: 1;
 }
 
+
+/* Distribuye las columnas de colores dentro del contenedor */
 
 .columnas {
   display: flex;
   min-height: 100px;
-  position: relative;
   flex: 1;
-
+  gap: 0.5rem;
 }
 
-.col {
-  display: flex;
-  position: relative;
+.columna {
   flex: 1;
+  display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-end;
-  padding-bottom: 9vh;
-  }
-
-.col div {
-  margin-bottom: 30px;
-  align-items: center;
-  justify-content: flex-end;
+  justify-content:end;
+  
+  
 }
 
-.open {
-  width: 30px;
-  height: 25px;
-  background: transparent;
-  position: absolute;
-  border: 0;
+.texto-columna {
+  display: flex;
+  flex-direction: column;
+  font-family: "Agrave Pro", cursive, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 0.5rem;
+  cursor: pointer;
+  margin-bottom: 8rem;
+  
 }
 
-.open svg {
-  display: none;
-}
-
-.open svg.visible {
-  display: block;
-}
 
 /* ========================================================================
-                     FOOTER
+                         FOOTER
 ======================================================================== */
+
+/* Presentación del pie de página */
 
 footer {
   font-size: 0.8rem;
-  background-color: hsl(120, 77%, 80%);
+  background-color: var(--color-footer);
+  color: var(--color-texto);
   padding: 0.5rem;
   text-align: center;
   font-weight: bold;
 }
 
+
 /* ========================================================================
-                     MEDIA QUERY
+                         MEDIA QUERIES
 ======================================================================== */
 
+/* Adaptación del diseño para tablets y pantallas medianas */
 
 @media (max-width: 768px) {
-  #colores-columnas {
+  .columnas {
     flex-wrap: wrap;
+   
   }
 
-  .col {
-    flex: 0 0 33.333%;
-     min-width: 0;
+  .columna {
+    flex: 1 1 33.333%;
+    min-width: 0;
   }
 
   header {
-  grid-template-columns: 1fr;
-  gap: var(--espacio-sm);
+    grid-template-columns: 1fr;
+    gap: var(--espacio-sm);
+  }
+
+  .logo-titulo {
+    justify-content: center;
+  }
+
+  header p {
+    text-align: center;
+    font-size: var(--espacio-sm);
+  }
+
+  .generacion {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+  }
+
+  .generacion h2 {
+    font-size: var(--espacio-sm);
+    text-align: center;
+  }
 }
 
-.logo-titulo {
-  justify-content: center;
-}
-
-header p {
-  text-align: center;
-  font-size: var(--espacio-sm);
-}
-
-.generacion {
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  justify-content: center;
-}
-
-.generacion h2 {
-  font-size: var(--espacio-sm);
-  text-align: center;
-}
-
-
-
+/* Adaptación del diseño para teléfonos y pantallas pequeñas */
 
 @media (max-width: 480px) {
-   #colores-columnas {
-    flex-wrap: wrap;
+  .columnas {
+    
+    flex: 50% 50%;
   }
-
-  .col {
-    flex: 0 0 50%;
-     min-width: 0;
-  }
-
-  header {
-  grid-template-columns: 1fr;
-  gap: var(--espacio-sm);
 }
-
-.logo-titulo {
-  justify-content: center;
-}
-
-header p {
-  text-align: center;
-  font-size: var(--espacio-sm);
-}
-
-.generacion {
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  justify-content: center;
-}
-
-.generacion h2 {
-  font-size: var(--espacio-sm);
-  text-align: center;
-}
-}
-} 
